@@ -19,10 +19,10 @@
 
 # OLD content, not yet cleaned up
 
-[Using QuteScoop](Using)
+[Using QuteScoop](Using-old)
 
-[Help / support](Help) - about Free Software and getting help with it
+[Help / support](Help-old) - about Free Software and getting help with it
 
-[Compile](Compile) - how to compile the program from source code
+[Compile](Compile-old) - how to compile the program from source code
 
-[Ideas for QuteScoop](Ideas)
+[Ideas for QuteScoop](Ideas-old)
