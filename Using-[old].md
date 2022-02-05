@@ -1,6 +1,6 @@
 [TOC]
 
-Using QuteScoop
+Using QuteScoop [outdated]
 ===============
 This is no manual yet (we are looking for users wanting to contribute one!) - but we describe some use cases here.
 
