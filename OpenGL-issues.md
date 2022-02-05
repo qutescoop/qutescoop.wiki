@@ -16,3 +16,4 @@ If "simple labels" (`Preferences => Display (general)`) is selected, the click s
 | v2.3.0 | Win 11 | Nvidia Game Ready | NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE20 | 4.6.0 NVIDIA 496.49 and 511.65 | both | yes | ✅ | @dsamuelis |
 | v2.3.0 | Win 11 | (laptop) | | | both | no | ✅ | @dsamuelis |
 | v2.3.0-18 | Linux: Manjaro | i915 (Linux 5.16.2) | Mesa Intel(R) UHD Graphics 620 (KBL GT2) | 4.6 (Compatibility Profile) Mesa 21.3.4 | both | no | ✅ | @jonaseberle |
+| v2.3.0 | Win | | NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2 | 4.6.0 NVIDIA 511.65 | both | no | ✅ | @diibify |
