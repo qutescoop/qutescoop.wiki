@@ -1,4 +1,6 @@
-* We are currently chasing problems with label-clicking and performance [OpenGL issues](OpenGL issues)
+* OpenGL user survey: [OpenGL issues](OpenGL-issues)
+
+
 
 OLD Wiki Links
 -----
