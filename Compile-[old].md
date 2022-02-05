@@ -1,6 +1,6 @@
 [TOC]
 
-### Building/compiling QuteScoop ###
+### Building/compiling QuteScoop [old] ###
 Compiling is the best way to get the most up-to-date QuteScoop. If there are no binary packages available for your platform, it is the ''only'' way to get it running.
 
 QuteScoop uses the Qt framework which can be downloaded here: https://www.qt.io/download (mind that we are still using Qt4).
