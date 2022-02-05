@@ -19,8 +19,8 @@
 
 # OLD content, not yet cleaned up
 
-[Using QuteScoop](Using-old)
+[Using QuteScoop](Using-[old])
 
-[Help / support](Help-old) - about Free Software and getting help with it
+[Help / support](Help-[old]) - about Free Software and getting help with it
 
-[Compile](Compile-old) - how to compile the program from source code
+[Compile](Compile-[old]) - how to compile the program from source code
