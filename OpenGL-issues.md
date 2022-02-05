@@ -17,4 +17,5 @@ If "simple labels" (`Preferences => Display (general)`) is selected, the click s
 | v2.3.0 | Win 11 | (laptop) | | | both | no | ✅ | @dsamuelis |
 | v2.3.0 | Win | | NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2 | 4.6.0 NVIDIA 511.65 | both | no | ✅ | @diibify |
 | v2.3.0-18 | Linux: Manjaro | i915 (Linux 5.16.2) | Mesa Intel(R) UHD Graphics 620 (KBL GT2) | 4.6 (Compatibility Profile) Mesa 21.3.4 | both | no | ✅ | @jonaseberle |
+| v2.3.0-17 | Linux: Manjaro | amdgpu (Linux 5.16.2) | AMD RENOIR (DRM 3.44.0, 5.16.2-1-MANJARO, LLVM 13.0.0) | 4.6 (Compatibility Profile) Mesa 21.3.4 | both | no | ✅ | @jonaseberle |
 | v2.3.0-17 | Linux: Ubuntu 20.4 | i915 (Linux 5.4.0) | Mesa DRI Intel(R) HD Graphics 520 (SKL GT2) | 3.0 Mesa 21.0.3 | both | no | ✅ | @jonaseberle |
