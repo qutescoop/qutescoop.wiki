@@ -24,5 +24,3 @@
 [Help / support](Help-old) - about Free Software and getting help with it
 
 [Compile](Compile-old) - how to compile the program from source code
-
-[Ideas for QuteScoop](Ideas-old)
