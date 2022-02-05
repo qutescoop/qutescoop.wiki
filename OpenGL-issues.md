@@ -7,6 +7,8 @@ https://github.com/qutescoop/qutescoop/issues/46
 Right clicking on labels draws a pilot's/airport's route(s).
 Left clicking shows the info window (or a select box first if there are multiple clients in the area).
 
+If "simple labels" (`Preferences => Display (general)`) is selected, the click spot area is very small and only in the bottom left corner of the label.
+
 
 | Tested version | OS | GPU | driver | "simple labels" activated in preferences? | run as Admin | works? | user | notes
 |---|---|---|---|---|---|---|---|---|
