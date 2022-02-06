@@ -9,10 +9,11 @@ Left clicking shows the info window (or a select box first if there are multiple
 
 If "simple labels" (`Preferences => Display (general)`) is selected, the click spot area is very small and only in the bottom left corner of the label.
 
+It has been reported that the clickspots have a vertical offset (~ 50px above the label).
 
 | Tested version | OS | GPU driver | GL_RENDERER | GL_VERSION | "simple labels"? | run as Admin | works? | user | notes
 |---|---|---|---|---|---|---|---|---|---|
-| v2.3.0 | Win 11 | Nvidia Game Ready | NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE2 | 4.6.0 NVIDIA 496.49 and 511.65 | both | no | ❌ | @dsamuelis | occasionally works directly after boot
+| v2.3.0 | Win 11 | Nvidia Game Ready | NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE2 | 4.6.0 NVIDIA 496.49 and 511.65 | both | no | ❌ | @dsamuelis | occasionally works directly after boot; If I run SimAirport, close it and then start Qutescoope: no offset; If I run Chrome, close it and then start Qutescoop: vertical offset
 | v2.3.0 | Win 11 | Nvidia Game Ready | NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE20 | 4.6.0 NVIDIA 496.49 and 511.65 | both | yes | ✅ | @dsamuelis |
 | v2.3.0 | Win 11 | (laptop) | | | both | no | ✅ | @dsamuelis |
 | v2.3.0 | Win | | NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2 | 4.6.0 NVIDIA 511.65 | both | no | ✅ | @diibify |
