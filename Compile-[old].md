@@ -1,4 +1,7 @@
-TODO: This refers to Qt4. We are now using Qt5.
+Changes that are not reflected here yet: 
+* This refers to Qt4. We are now using Qt5 (and soon Qt6).
+* We are not using the BitRock installer any more (we distribute pure .zip).
+* This is the Git repository now. Not the mentioned SVN.
 
 ### Building/compiling QuteScoop [old] ###
 Compiling is the best way to get the most up-to-date QuteScoop. If there are no binary packages available for your platform, it is the ''only'' way to get it running.
