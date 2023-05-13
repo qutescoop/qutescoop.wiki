@@ -1,5 +1,9 @@
 ## User manual
 
+### Download
+
+Download from the [releases](https://github.com/qutescoop/qutescoop/releases) page. The downloads are found under "Assets" for each release.
+
 ### [Installation](Installation)
   * [Windows](Installation#windows)
   * [Linux](Installation#linux)
