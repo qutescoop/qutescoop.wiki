@@ -1,17 +1,17 @@
-# [Installation](Installation)
+## [Installation](Installation)
   * [Windows](Installation#windows)
   * [Linux](Installation#linux)
   * [Mac](Installation#macos)
 
 
-# older content
+## older content
 
-## User surveys
+### User surveys
 
 [OpenGL issues](OpenGL-issues) - click-spot problem user survey - discussed in [Issue #46](https://github.com/qutescoop/qutescoop/issues/46), resolved in [Pull Request #122](https://github.com/qutescoop/qutescoop/pull/122)
 
 
-## not yet cleaned up
+### not yet cleaned up
 
 [Using QuteScoop](Using-[old])
 
