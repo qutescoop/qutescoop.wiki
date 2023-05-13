@@ -1,4 +1,6 @@
-## [Installation](Installation)
+## User manual
+
+### [Installation](Installation)
   * [Windows](Installation#windows)
   * [Linux](Installation#linux)
   * [Mac](Installation#macos)
