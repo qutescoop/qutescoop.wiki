@@ -1,11 +1,9 @@
-## Installation
-
-### Windows
+## Windows
 
 Download `QuteScoop-...-win.zip` and unzip it.
 Run `QuteScoop.exe`.
 
-### Linux
+## Linux
 
 Using the shell just because ... we can.
 ```
@@ -18,6 +16,6 @@ tar xvzf QuteScoop-*-linux.tgz --one-top-level
 QuteScoop-*-linux/QuteScoop.sh
 # there is a QuteScoop.desktop packaged that you can adapt and integrate.
 ```
-### MacOS
+## MacOS
 
 Currently suspended. Please join the discussion [here](https://github.com/qutescoop/qutescoop/issues/48) if you are interested in Mac builds.
