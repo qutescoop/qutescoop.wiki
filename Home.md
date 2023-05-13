@@ -1,7 +1,7 @@
 # [Installation](Installation)
-  * [Windows](Installation#Windows)
-  * [Linux](Installation#Linux)
-  * [Mac](Installation#Mac)
+  * [Windows](Installation#windows)
+  * [Linux](Installation#linux)
+  * [Mac](Installation#macos)
 
 
 # older content
