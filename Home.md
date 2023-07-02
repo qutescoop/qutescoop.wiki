@@ -9,6 +9,12 @@ Download from the [releases](https://github.com/qutescoop/qutescoop/releases) pa
   * [Linux](Installation#linux)
   * [Mac](Installation#macos)
 
+### Usage
+#### Dark Mode
+
+On Windows, dark mode is not enabled automatically with the operating system default style. If you prefer a dark color scheme, start QuteScoop like this: `QuteScoop.exe -platform windows:darkmode=2`.
+
+----
 
 ### not yet cleaned up
 
