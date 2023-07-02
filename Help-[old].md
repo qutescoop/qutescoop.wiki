@@ -1,5 +1,5 @@
-## Free software? - what the heck? ##
-QuteScoop is not only 'free' as in 'free beer', but it gives you a much wider range of freedom by supplying the source code ('the beer recipe'). This **Open Source development model** has several widely known advantages that you can grasp by googling it, but one perspective is often overseen and I want to point it out:
+## Libre software? - what the heck? ##
+QuteScoop is not only 'free' as in 'free beer', but it gives you a much wider range of freedom by supplying the source code ('the beer recipe'). We call that *libre* to make a distinction to "only" *free*. This **Open Source development model** has several advantages that you can grasp by googling it, but one perspective is often overseen and I want to point it out:
 
 Open Source software **allows you to take control**! 
 If you want a specific function in it or experience a nasty error but we as the developpers do not want/are too lazy/have no time to work on it, you have **the full right to do it yourself**. This is **very different to what most people are experienced** so far. In open source software, the producer (developper) will provide you **with all means to make the product (software) yourself** - and even change it from the ground up!
