@@ -20,19 +20,17 @@ As you see, the only thing that puts us as QuteScoop's current developers apart 
 QuteScoop is licensed under the GNU Public License (GPL) 3.
 
 
-## QuteScoop's data locations
+## QuteScoop's settings
 
-We know 3 locations:
-1) **application directory**: holds unchangeable program data that does not need to have write-permissions by the user - this is where the QuteScoop(.exe) binary and some other unchangeable files reside.
-2) **application data directory**: user-writable location (holds auto-updateable sector, continent, airline... data, saved VATSIM-status, ...). - See Debug Log where your user data is stored.
+The settings use the preferred method/location of the operating system.
+
 Typical locations are:
-3) **settings location**: All preferences, window locations,... - uses the platform's recommended way to save settings. See Debug Log where your settings are stored.
-Typical locations are:
-  * Linux: $HOME/.config/QuteScoop/QuteScoop.conf
-  * Windows: in the registry (run regedit.exe to edit): \HKEY_CURRENT_USER\Software\QuteScoop\QuteScoop
-  * Mac OSX: $HOME/Library/Preferences/org.QuteScoop.QuteScoop.plist
-When started from a console, QuteScoop will tell you where it loaded its settings from.
+  * Linux: `$HOME/.config/QuteScoop/QuteScoop.conf`
+  * Windows: in the registry (run regedit.exe to edit): `\HKEY_CURRENT_USER\Software\QuteScoop\QuteScoop`
+  * Mac OSX: `$HOME/Library/Preferences/org.QuteScoop.QuteScoop.plist`
 
-## Reporting errors/bugs
+→ **Hint:** When started from a console, QuteScoop will tell you where it loaded its settings from. It is also in the first lines of the `log.txt`.
 
-Please include the `log.txt` from the application directory.
+## `log.txt`
+
+The log file can be found in the application directory (the same directory that holds the `QuteScoop[.exe]`). Please add it when you file bugs.
