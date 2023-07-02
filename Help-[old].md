@@ -1,12 +1,3 @@
-# Help / get in touch [old]
-
-### Contact ###
-If you have questions or want to get in touch:
-* You can use the **project forums on SourceForge**: https://sourceforge.net/projects/qutescoop/forums
-* The most active **developper and user channel** can be found on the VATSIM Germany forum: http://board.vacc-sag.org/49/28031 (German, but no problem if you post in English)
-* Individual developpers are found in the program's *About* box or the *README.html* file in the application directory. Please consider the other contact possibilities first for initial contact as we try to build up a publically accessible knowledge-base.
-
-
 ## Free software? - what the heck? ##
 QuteScoop is not only 'free' as in 'free beer', but it gives you a much wider range of freedom by supplying the source code ('the beer recipe'). This **Open Source development model** has several widely known advantages that you can grasp by googling it, but one perspective is often overseen and I want to point it out:
 
