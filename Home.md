@@ -16,7 +16,7 @@ On Windows 10/11, dark mode is not enabled automatically with the operating syst
 
 Nota bene: Once QuteScoop will use the newer Qt6 libraries, this will [hopefully be obsolete and be set automatically](https://www.qt.io/blog/dark-mode-on-windows-11-with-qt-6.5).
 
-#### Help / support
+### Help / support
 See [Help / support](Help) – about Free Software and how to get help with QuteScoop
 
 ----
