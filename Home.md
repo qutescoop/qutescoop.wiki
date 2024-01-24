@@ -20,8 +20,6 @@ Nota bene: Once QuteScoop will use the newer Qt6 libraries, this will [hopefully
 
 ### not yet cleaned up
 
-[Using QuteScoop](Using-[old])
-
 [Help / support](Help-[old]) - about Free Software and how to get help with it
 
 [Compile](Compile-[old]) - how to compile the program from source code
