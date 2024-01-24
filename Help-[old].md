@@ -33,4 +33,4 @@ Typical locations are:
 
 ## `log.txt`
 
-The log file can be found in the application directory (the same directory that holds the `QuteScoop[.exe]`). Please add it when you file bugs.
+The log file can be found in the application directory (the same directory that holds the `QuteScoop[.exe]`). Please add it to your bug report when you file bugs.
